@@ -59,7 +59,7 @@
 
 
   <!-- ===================== HEADER ===================== -->
-  <header class="fixed inset-0 bg-purple text-white border-b-[1px] h-(--header-height) flex items-center z-10">
+  <header class="fixed inset-0 bg-purple text-white border-b h-(--header-height) flex items-center z-10">
 
     <button class="grid size-11 place-items-center text-2xl lg:hidden">
       <svg class="stroke-current stroke-2 icon">
@@ -69,9 +69,9 @@
 
     <nav class="hidden lg:block px-20">
       <ul class="flex gap-10 font-bold font-heading text-lg uppercase tracking-widest">
-        <li>Snack'n Waffles</li>
-        <li>Stuffed Waffles</li>
-        <li>Food Service</li>
+        <li><a href="" class="hover:opacity-50">Snack'n Waffles</a></li>
+        <li><a href="" class="hover:opacity-50">Stuffed Waffles</a></li>
+        <li><a href="" class="hover:opacity-50">Food Service</a></li>
       </ul>
     </nav>
 
@@ -86,9 +86,9 @@
     <!-- ===================== HERO ===================== -->
     <section class="bg-[url(../assets/images/hero-bg.jpg)] bg-cover w-full h-[90vh]">
       <div class="grid gap-10 grid-cols-3 h-full p-20">
-        <div><img src="assets/images/hero-waffle.png" alt="" class="aspect-square object-scale-down"></div>
+        <div><img src="assets/images/hero-waffle.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
         <div class="text-white text-center uppercase mt-20"><h1 class="font-heading font-bold text-8xl mb-20">Wild Blueberry!</h1><h2 class="font-script font-bold text-5xl">Ready to eat, already sweet!</h2></div>
-        <div><img src="assets/images/hero-pack.png" alt="" class="aspect-square object-scale-down"></div>
+        <div><img src="assets/images/hero-pack.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
       </div>
     </section>
 
@@ -120,27 +120,27 @@
           <!-- Desktop: thumbnails -->
           <ul class="mt-1.5 hidden grid-cols-5 gap-1.5 md:grid">
             <li><button
-                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus hover:outline-ink"
                 type="button" data-carousel-go="0" aria-label="Show photo 1"><img
                   class="aspect-square w-full object-cover" src="assets/images/gallery-1-thumb.png" alt="" width="240"
                   height="240"></button></li>
             <li><button
-                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus hover:outline-ink"
                 type="button" data-carousel-go="1" aria-label="Show photo 2"><img
                   class="aspect-square w-full object-cover" src="assets/images/gallery-2-thumb.png" alt="" width="240"
                   height="240"></button></li>
             <li><button
-                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus hover:outline-ink"
                 type="button" data-carousel-go="2" aria-label="Show photo 3"><img
                   class="aspect-square w-full object-cover" src="assets/images/gallery-3-thumb.jpg" alt="" width="240"
                   height="240"></button></li>
             <li><button
-                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus hover:outline-ink"
                 type="button" data-carousel-go="3" aria-label="Show photo 4"><img
                   class="aspect-square w-full object-cover" src="assets/images/gallery-4-thumb.jpg" alt="" width="240"
                   height="240"></button></li>
             <li><button
-                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus hover:outline-ink"
                 type="button" data-carousel-go="4" aria-label="Show photo 5"><img
                   class="aspect-square w-full object-cover" src="assets/images/gallery-5-thumb.jpg" alt="" width="240"
                   height="240"></button></li>
@@ -255,8 +255,8 @@
     <section class="bg-white h-[90vh]">
       <h3 class="font-heading text-center font-semibold text-3xl tracking-wider text-purple my-20 uppercase">More flavors to love</h3>
       <div class="flex justify-center items-center h-full">
-        <div><a href=""><img src="assets/images/flavor-buttery-maple-box.png" alt=""></a></div>
-        <div><a href=""><img src="assets/images/flavor-sweet-cinnamon-box.png" alt=""></a></div>
+        <div><a href=""><img src="assets/images/flavor-buttery-maple-box.png" alt="" class="aspect-square object-scale-down transition duration-300 hover:scale-105"></a></div>
+        <div><a href=""><img src="assets/images/flavor-sweet-cinnamon-box.png" alt="" class="aspect-square object-scale-down transition duration-300 hover:scale-105"></a></div>
       </div>
     </section>
 
@@ -271,13 +271,13 @@
 
     <nav aria-label="Footer">
       <ul class="flex text-center text-xl font-bold uppercase tracking-widest">
-        <li class="flex-1"><a class="hover:opacity-70" href="#">Snack'n Waffles</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">Stuffed</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">Find us</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">Food service</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">About us</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">FAQ</a></li>
-        <li class="flex-1"><a class="hover:opacity-70" href="#">Contact</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">Snack'n Waffles</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">Stuffed</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">Find us</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">Food service</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">About us</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">FAQ</a></li>
+        <li class="flex-1 transition duration-300 hover:rotate-4 hover:scale-105"><a href="#">Contact</a></li>
       </ul>
     </nav>
 
