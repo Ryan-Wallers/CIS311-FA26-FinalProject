@@ -19,7 +19,7 @@
   <script src="js/main.js" defer></script>
 </head>
 
-<body class="bg-white text-black font-body">
+<body class="bg-white text-ink font-body">
   <!-- SVG sprite: each <symbol> is drawn wherever <use href="#icon-..."> appears. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="icon-menu" viewBox="0 0 24 24">
@@ -82,13 +82,13 @@
   <!-- ===================== MOBILE MENU (native dialog) ===================== -->
 
 
-  <main id="main" class="mt-(--header-height)">
+  <main id="main" class="mt-(--header-height) bg-white">
     <!-- ===================== HERO ===================== -->
-    <section class="bg-[url(../assets/images/hero-bg.jpg)] bg-cover w-full h-[90vh]">
-      <div class="grid gap-10 grid-cols-3 h-full p-20">
-        <div><img src="assets/images/hero-waffle.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
-        <div class="text-white text-center uppercase mt-20"><h1 class="font-heading font-bold text-8xl mb-20">Wild Blueberry!</h1><h2 class="font-script font-bold text-5xl">Ready to eat, already sweet!</h2></div>
-        <div><img src="assets/images/hero-pack.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
+    <section class="bg-hero bg-cover w-full h-[90vh]">
+      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] text-pretty h-full py-20">
+        <div class="hidden lg:block"><img src="assets/images/hero-waffle.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
+        <div class="text-white text-center uppercase mt-20"><h1 class="font-heading font-bold text-7xl mx-auto mb-10 max-w-[6.5em]">Wild Blueberry!</h1><h2 class="font-script font-bold text-5xl max-w-[6.5em] mx-auto">Ready to eat, already sweet!</h2></div>
+        <div class="hidden lg:block"><img src="assets/images/hero-pack.png" alt="" class="aspect-square object-scale-down transition duration-300 ease-in-out hover:rotate-5 hover:scale-110"></div>
       </div>
     </section>
 
@@ -151,14 +151,14 @@
       <!-- Right -->
       <div>
         <h3 class="font-heading font-bold text-6xl text-purple">Wild Blueberry!</h3>
-        <p class="text-xl my-5">Phenomenal flavor, straight out of the freezer! Snack'n Waffles are ready to eat, already sweet making them the perfect breakfast, lunch and snack, no matter how much else you have on your plate!</p>
+        <p class="text-xl my-5 leading-relaxed">Phenomenal flavor, straight out of the freezer! Snack'n Waffles are ready to eat, already sweet making them the perfect breakfast, lunch and snack, no matter how much else you have on your plate!</p>
         <ul class="text-lg list-disc ml-10">
-          <li>6 individually wrapped Snack'n Waffles per box</li>
-          <li>42% less sugar than waffles with syrup</li>
-          <li>5g of protein</li>
-          <li>Made in a nut free facility</li>
-          <li>No artificial flavors, preservatives or colors added</li>
-          <li>No high fructose corn syrup</li>
+          <li class="my-2">6 individually wrapped Snack'n Waffles per box</li>
+          <li class="my-2">42% less sugar than waffles with syrup</li>
+          <li class="my-2">5g of protein</li>
+          <li class="my-2">Made in a nut free facility</li>
+          <li class="my-2">No artificial flavors, preservatives or colors added</li>
+          <li class="my-2">No high fructose corn syrup</li>
         </ul>
         <details class="group">
           <summary class="font-heading font-semibold text-xl uppercase p-5 border-b border-line cursor-pointer list-none flex items-center">Ingredients<span class="ml-auto group-open:rotate-90"><img src="assets/icons/chevron-right.svg" alt=""></span></summary>
@@ -167,80 +167,81 @@
         </details>
         <details class="group">
           <summary class="font-heading font-semibold text-xl uppercase p-5 border-b border-line cursor-pointer list-none flex items-center">Nutrition<span class="ml-auto group-open:rotate-90"><img src="assets/icons/chevron-right.svg" alt=""></span></summary>
-          <table class="border border-line w-full m-5 p-5">
-            <tr class="bg-gray-50 border-b border-line">
-              <th class="uppercase font-heading font-semibold">Key</th>
-              <th class="uppercase font-heading font-semibold">Value</th>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>6 servings per container</td>
-              <td></td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Serving Size</td>
-              <td>1 Waffle (55g)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Calories</td>
-              <td>200</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Total Fat</td>
-              <td>8g (10%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Saturated Fat</td>
-              <td>3g (20%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Trans Fat</td>
-              <td>0g</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Cholesterol</td>
-              <td>25mg (8%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Sodium</td>
-              <td>230mg (10%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Total Carbohydrate</td>
-              <td>30g (11%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Dietary Fiber</td>
-              <td>2g (7%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Total Sugars</td>
-              <td>12g</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td></td>
-              <td>Includes 11g Added Sugars (22%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Protein</td>
-              <td>5g (10%DV)</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Vitamin D</td>
-              <td>0%</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Calcium</td>
-              <td>2%</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Potassium</td>
-              <td>2%</td>
-            </tr>
-            <tr class="border-b border-line hover:bg-gray-100 transition">
-              <td>Iron</td>
-              <td>6%</td>
-            </tr>
-          </table>
+          <div class="border border-line w-full m-3 p-3">
+            <table class="w-full tracking-wider nutrition-table table-auto">
+              <tr class="bg-gray-50 border-b border-line">
+                <th class="uppercase font-heading font-semibold">Nutrition</th>
+                <th class="uppercase font-heading font-semibold">Amount</th>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition">
+                <td colspan="2">6 servings per container</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Serving Size</td>
+                <td>1 Waffle (55g)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Calories</td>
+                <td>200</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Total Fat</td>
+                <td>8g (10%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Saturated Fat</td>
+                <td>3g (20%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Trans Fat</td>
+                <td>0g</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Cholesterol</td>
+                <td>25mg (8%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Sodium</td>
+                <td>230mg (10%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Total Carbohydrate</td>
+                <td>30g (11%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Dietary Fiber</td>
+                <td>2g (7%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Total Sugars</td>
+                <td>12g</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Added Sugars</td>
+                <td>11g (22%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Protein</td>
+                <td>5g (10%DV)</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Vitamin D</td>
+                <td>0%</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Calcium</td>
+                <td>2%</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Potassium</td>
+                <td>2%</td>
+              </tr>
+              <tr class="border-b border-line hover:bg-gray-100 transition p-2">
+                <td>Iron</td>
+                <td>6%</td>
+              </tr>
+            </table>
+          </div>
         </details>
       </div>
     </section>
@@ -252,17 +253,47 @@
 
 
     <!-- ===================== MORE FLAVORS ===================== -->
-    <section class="bg-white h-[90vh]">
-      <h3 class="font-heading text-center font-semibold text-3xl tracking-wider text-purple my-20 uppercase">More flavors to love</h3>
-      <div class="flex justify-center items-center h-full">
+    <section class="bg-white">
+      <h3 class="font-heading text-center font-semibold text-3xl tracking-wider text-purple mt-20 uppercase">More flavors to love</h3>
+      <div class="flex justify-center items-center">
         <div><a href=""><img src="assets/images/flavor-buttery-maple-box.png" alt="" class="aspect-square object-scale-down transition duration-300 hover:scale-105"></a></div>
         <div><a href=""><img src="assets/images/flavor-sweet-cinnamon-box.png" alt="" class="aspect-square object-scale-down transition duration-300 hover:scale-105"></a></div>
       </div>
     </section>
 
     <!-- ===================== TESTIMONIALS ===================== -->
-    <section>
-
+    <section class="bg-yellow h-[90vh] flex items-center justify-between">
+      <button class="bg-black text-white rounded-sm hover:cursor-pointer m-3 p-3">
+        <svg class="stroke-current stroke-2 icon rotate-180">
+          <use href="#icon-chevron-right"/>
+        </svg>
+      </button>
+      <div class="bg-white rounded-4xl py-10 px-20">
+        <div class="text-purple flex justify-center gap-2 my-5">
+          <svg class="stroke-current fill-current stroke-2 icon aspect-square object-cover h-6 w-6">
+            <use href="#icon-star" />
+          </svg>
+          <svg class="stroke-current fill-current stroke-2 icon aspect-square object-cover h-6 w-6">
+            <use href="#icon-star" />
+          </svg>
+          <svg class="stroke-current fill-current stroke-2 icon aspect-square object-cover h-6 w-6">
+            <use href="#icon-star" />
+          </svg>
+          <svg class="stroke-current fill-current stroke-2 icon aspect-square object-cover h-6 w-6">
+            <use href="#icon-star" />
+          </svg>
+          <svg class="stroke-current fill-current stroke-2 icon aspect-square object-cover h-6 w-6">
+            <use href="#icon-star" />
+          </svg>
+        </div>
+        <p class="text-ink-soft text-center my-3 text-xl">"Your wild blueberry waffles are delicious!"</p>
+        <p class="uppercase font-bold font-heading text-lg tracking-wide text-center">Diane, IL</p>
+      </div>
+      <button class="bg-black text-white rounded-sm hover:cursor-pointer m-3 p-3">
+        <svg class="stroke-current stroke-2 icon">
+          <use href="#icon-chevron-right"/>
+        </svg>
+      </button>
     </section>
   </main>
   <!-- ===================== FOOTER ===================== -->

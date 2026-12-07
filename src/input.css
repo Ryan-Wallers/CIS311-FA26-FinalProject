@@ -11,7 +11,7 @@
   --color-focus: #4a90e2;
 
   --font-heading: 'Asap', sans-serif;
-  --font-script: 'Just Another Hand', cursive;
+  --font-script: 'Just Another Hand', sans-serif;
   --font-body: 'Lato', sans-serif;
   --font-quote: 'Open Sans', sans-serif;
 
@@ -40,6 +40,10 @@
       --header-height: 5.875rem;
       --logo-size: 11.25rem;
     }
+  }
+
+  .nutrition-table td, .nutrition-table th {
+    padding: calc(var(--spacing) * 4) /* 0.5rem = 8px */;
   }
 }
 
